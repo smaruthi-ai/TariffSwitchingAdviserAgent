@@ -1,0 +1,302 @@
+[
+  {
+    "id": "P01",
+    "name": "Ada Fernsby",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "2700",
+      "gas_kwh": "11500",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P02",
+    "name": "Bram Holloway",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "4800",
+      "gas_kwh": "12000",
+      "profile_id": "ev_overnight"
+    }
+  },
+  {
+    "id": "P03",
+    "name": "Cerys Pennant",
+    "meter_type": "single_rate",
+    "half_hourly_consent": false,
+    "payment_method": "on_receipt",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": true,
+    "usage": {
+      "electricity_kwh": "1800",
+      "gas_kwh": "8000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P04",
+    "name": "Dev Achari",
+    "meter_type": "smart",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-FIX12",
+    "current_tariff_end_date": "2027-01-15",
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "3100",
+      "gas_kwh": "13500",
+      "profile_id": "home_worker"
+    }
+  },
+  {
+    "id": "P05",
+    "name": "Elin Marrow",
+    "meter_type": "economy7",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-E7",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "6500",
+      "gas_kwh": null,
+      "profile_id": "storage_heating"
+    }
+  },
+  {
+    "id": "P06",
+    "name": "Femi Okonta",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-FIX12",
+    "current_tariff_end_date": "2027-09-30",
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "2900",
+      "gas_kwh": "11000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P07",
+    "name": "Greta Lindqvist",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "7200",
+      "gas_kwh": null,
+      "profile_id": "ev_overnight"
+    }
+  },
+  {
+    "id": "P08",
+    "name": "Hamish Doyle",
+    "meter_type": "single_rate",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "2200",
+      "gas_kwh": "9000",
+      "profile_id": "flat"
+    }
+  },
+  {
+    "id": "P09",
+    "name": "Ines Varga",
+    "meter_type": "economy7",
+    "half_hourly_consent": false,
+    "payment_method": "on_receipt",
+    "current_tariff_id": "BW-E7",
+    "current_tariff_end_date": null,
+    "priority_services_register": true,
+    "usage": {
+      "electricity_kwh": "4200",
+      "gas_kwh": null,
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P10",
+    "name": "Jonah Pike",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "on_receipt",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "3400",
+      "gas_kwh": "14000",
+      "profile_id": "home_worker"
+    }
+  },
+  {
+    "id": "P11",
+    "name": "Kaveri Nair",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "1500",
+      "gas_kwh": "6000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P12",
+    "name": "Leo Brannigan",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-FIX12",
+    "current_tariff_end_date": "2026-12-20",
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "3800",
+      "gas_kwh": "16000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P13",
+    "name": "Mira Szabo",
+    "meter_type": "smart",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": true,
+    "usage": {
+      "electricity_kwh": "2600",
+      "gas_kwh": "12500",
+      "profile_id": "home_worker"
+    }
+  },
+  {
+    "id": "P14",
+    "name": "Noel Ashcroft",
+    "meter_type": "economy7",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-E7",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "3000",
+      "gas_kwh": "10000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P15",
+    "name": "Orla Quinlan",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-E7",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "8000",
+      "gas_kwh": null,
+      "profile_id": "storage_heating"
+    }
+  },
+  {
+    "id": "P16",
+    "name": "Priya Ramsden",
+    "meter_type": "single_rate",
+    "half_hourly_consent": false,
+    "payment_method": "on_receipt",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "4100",
+      "gas_kwh": "18000",
+      "profile_id": "home_worker"
+    }
+  },
+  {
+    "id": "P17",
+    "name": "Quentin Hale",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "5500",
+      "gas_kwh": null,
+      "profile_id": "ev_overnight"
+    }
+  },
+  {
+    "id": "P18",
+    "name": "Rosa Tamberlane",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-FIX12",
+    "current_tariff_end_date": "2027-05-31",
+    "priority_services_register": true,
+    "usage": {
+      "electricity_kwh": "2000",
+      "gas_kwh": "9500",
+      "profile_id": "flat"
+    }
+  },
+  {
+    "id": "P19",
+    "name": "Sami Kettering",
+    "meter_type": "single_rate",
+    "half_hourly_consent": false,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-FIX12",
+    "current_tariff_end_date": "2027-03-01",
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "3300",
+      "gas_kwh": "12000",
+      "profile_id": "typical"
+    }
+  },
+  {
+    "id": "P20",
+    "name": "Tilly Okafor",
+    "meter_type": "smart",
+    "half_hourly_consent": true,
+    "payment_method": "direct_debit",
+    "current_tariff_id": "BW-DEFAULT",
+    "current_tariff_end_date": null,
+    "priority_services_register": false,
+    "usage": {
+      "electricity_kwh": "900",
+      "gas_kwh": null,
+      "profile_id": "flat"
+    }
+  }
+]
