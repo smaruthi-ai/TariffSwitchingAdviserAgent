@@ -5,6 +5,8 @@ description = "Tariff & Switching Adviser Agent for UK domestic energy (syntheti
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fastmcp>=4.2.7",
+    "google-adk>=2.16.0",
     "pydantic>=2.7",
 ]
 
