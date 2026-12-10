@@ -23,13 +23,17 @@ from tariff_adviser.data.desnz import (
 )
 from tariff_adviser.data.meters import (
     ActualMeterUsage,
-    get_actual_meter_usage as load_actual_meter_usage,
     list_synthetic_meters,
+)
+from tariff_adviser.data.meters import (
+    get_actual_meter_usage as load_actual_meter_usage,
 )
 from tariff_adviser.data.ofgem import (
     HouseholdSize,
     TdcvEstimate,
     TdcvVintage,
+)
+from tariff_adviser.data.ofgem import (
     get_ofgem_tdcv as load_ofgem_tdcv,
 )
 from tariff_adviser.engine.models import MeterType
